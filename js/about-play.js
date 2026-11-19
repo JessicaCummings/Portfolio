@@ -18,7 +18,7 @@ const ROUTES = [
   { id: "C", c: "G", ink: "#fff", word: "Civic tech", name: "Civic tech", sub: "Tech for the public good", cap: "civic projects", items: [
     ["Newlab", "Member through TripSlip. I help startups there, including Motmot, Constrat and Chip Motors"],
     ["Tech for social good", "VP and director of workshops. Grew the student org from 20 to 150+ members, drafted a grant that won $14,000 to pay 13 student fellows, and hosted 2 hackathons (one with PIT-UN)"],
-    ["PIT-UN student speaker and liaison", "Public Interest Technology University Network, 2024–2025"],
+    ["PIT-UN student liaison and speaker", "Public Interest Technology University Network, 2024–2025. Flown out to speak at PIT-UN 2024"],
     ["Florida resource map", "Florida Community Innovation Foundation, through UMSI Alternative Spring Break"] ] },
   { id: "L", c: "B", ink: "#fff", word: "Learning", name: "Now learning", sub: "What I’m teaching myself", cap: "things I’m learning", items: [
     ["Building Claude skills", "Like the consulting deck skill on my Play page"],
