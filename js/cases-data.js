@@ -151,5 +151,5 @@ const CASES = {
         note: "To respect the client’s confidentiality, the company, product and screens are left out. More detail is available in an interview." },
     ],
   },
-  constrat: { ready: true, locked: true, c: "G", ink: "#fff", letter: "C", name: "ConStrat AI", next: "ai-startup" },
+  constrat: { ready: true, locked: true, c: "G", ink: "#fff", letter: "C", name: "Constrat AI", next: "ai-startup" },
 };

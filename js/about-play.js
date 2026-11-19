@@ -16,8 +16,8 @@ const ROUTES = [
     ["Translate, don’t gatekeep", "Business, engineering and users should all understand the plan."],
     ["Honest", "I say what I don’t know, then go find out."] ] },
   { id: "C", c: "G", ink: "#fff", word: "Civic tech", name: "Civic tech", sub: "Tech for the public good", cap: "civic projects", items: [
-    ["Newlab", "Member through TripSlip. I help startups there, including Motmot, ConStrat and Chip Motors"],
-    ["Tech for social good", "VP and director of workshops. Grew the student org from 20 to 150+ members and brought in guest speakers and sponsors"],
+    ["Newlab", "Member through TripSlip. I help startups there, including Motmot, Constrat and Chip Motors"],
+    ["Tech for social good", "VP and director of workshops. Grew the student org from 20 to 150+ members, drafted a grant that won $14,000 to pay 13 student fellows, and hosted 2 hackathons (one with PIT-UN)"],
     ["PIT-UN student speaker and liaison", "Public Interest Technology University Network, 2024–2025"],
     ["Florida resource map", "Florida Community Innovation Foundation, through UMSI Alternative Spring Break"] ] },
   { id: "L", c: "B", ink: "#fff", word: "Learning", name: "Now learning", sub: "What I’m teaching myself", cap: "things I’m learning", items: [
