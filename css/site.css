@@ -92,7 +92,13 @@ body::after  { z-index: 7; opacity: var(--grain-over); mix-blend-mode: var(--gra
   display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: nowrap;   /* name pinned top-left, routes top-right */
   background: linear-gradient(var(--bg) calc(100% - 30px), transparent);   /* solid behind the whole buttons, fading out below them */
 }
-.nav .brand { font-weight: 800; font-size: 17px; letter-spacing: -0.01em; border-top: 3px solid var(--fg); padding-top: 6px; color: var(--fg); text-decoration: none; }
+.nav .brand { font-weight: 800; font-size: 17px; letter-spacing: -0.01em; color: var(--fg); text-decoration: none; display: inline-flex; flex-direction: column; }
+/* logo A6: rule running into the four line dots, name underneath */
+.nav .brand-line { display: flex; align-items: center; gap: 3px; margin-bottom: 6px; }
+.nav .brand-line::before { content: ""; flex: 1; height: 3px; background: var(--fg); margin-right: 3px; }
+.nav .brand-line i { width: 6px; height: 6px; border-radius: 50%; flex: none; }
+.nav .brand-line i:nth-child(1) { background: var(--Y); } .nav .brand-line i:nth-child(2) { background: var(--R); }
+.nav .brand-line i:nth-child(3) { background: var(--B); } .nav .brand-line i:nth-child(4) { background: var(--G); }
 .nav .brand { flex: none; align-self: flex-start; margin-top: -2px; }   /* sits higher than the route buttons, tucked into the corner */
 .nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; min-width: 0; }
 .route {
