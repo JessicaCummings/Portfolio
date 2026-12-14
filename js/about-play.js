@@ -5,22 +5,22 @@ const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* ---------- About: off the clock ----------
    To edit, change ROUTES only. Each item: [title, second line]. Anything starting with "Example" is placeholder copy.
-   ink = text color on that line's color (dark on yellow and orange, white on purple and blue). */
+   ink = text color on that line's color (dark on every line color except purple, which keeps white). */
 const ROUTES = [
   { id: "M", c: "P", ink: "#fff", word: "Music", name: "On repeat", sub: "What I've been listening to", cap: "songs on repeat", items: [
     ["Vienna", "Billy Joel"], ["Advice from Ray", "Zinadelphia"], ["I Have Nothing", "Whitney Houston"], ["The Good Life", "Sammy Rae & The Friends"], ["Anxiety", "Doechii"], ["I Will Overcome", "RAYE"] ] },
-  { id: "V", c: "R", ink: "#fff", word: "Values", name: "Core values", sub: "How I work", cap: "values I work by", items: [
+  { id: "V", c: "R", ink: "#111", word: "Values", name: "Core values", sub: "How I work", cap: "values I work by", items: [
     ["Curious", "I ask why until the system makes sense."],
     ["Ambitious", "I aim high, then make the plan to get there."],
     ["Access for everyone", "If someone can’t use it, it isn’t done."],
     ["Translate, don’t gatekeep", "Business, engineering and users should all understand the plan."],
     ["Honest", "I say what I don’t know, then go find out."] ] },
-  { id: "C", c: "G", ink: "#fff", word: "Civic tech", name: "Civic tech", sub: "Tech for the public good", cap: "civic projects", items: [
+  { id: "C", c: "G", ink: "#111", word: "Civic tech", name: "Civic tech", sub: "Tech for the public good", cap: "civic projects", items: [
     ["Newlab", "Member through TripSlip. I help startups there, including Motmot, Constrat and Chip Motors"],
     ["Tech for social good", "VP and director of workshops. Grew the student org from 20 to 150+ members, drafted a grant that won $14,000 to pay 13 student fellows, and hosted 2 hackathons (one with PIT-UN)"],
     ["PIT-UN student liaison and speaker", "Public Interest Technology University Network, 2024–2025. Flown out to speak at PIT-UN 2024"],
     ["Florida resource map", "Florida Community Innovation Foundation, through UMSI Alternative Spring Break"] ] },
-  { id: "L", c: "B", ink: "#fff", word: "Learning", name: "Now learning", sub: "What I’m teaching myself", cap: "things I’m learning", items: [
+  { id: "L", c: "B", ink: "#111", word: "Learning", name: "Now learning", sub: "What I’m teaching myself", cap: "things I’m learning", items: [
     ["Building Claude skills", "Like the consulting deck skill on my Play page"],
     ["Branding and marketing", "Building brand systems with Claude, starting with my own"],
     ["Sales", "Learning it hands-on at TripSlip"] ] },
@@ -34,9 +34,9 @@ const PROJECTS = [
   // look = the ticket's format (see TICKET_ART below): "tag" | "stub" | "solid" | "dark" | "strip"
   // art = the shape on it: "dots" | "halves" | "arrow" | "checker" | "quarters". code = the big type on a "tag".
   { kind: "site", label: "Hackathon · winner", letter: "H", look: "tag", code: "45:00", title: "The 45-Minute Mile", sub: "Think Technologies hackathon", c: "Y", ink: "#111", url: "http://the45minutemile.com/" },
-  { kind: "site", label: "Civic tech", letter: "C", look: "stub", art: "dots", title: "Florida Resource Map", sub: "UMSI spring break UX sprint for a nonprofit\u2019s resource map", c: "G", ink: "#fff", url: "https://www.linkedin.com/posts/this-is-what-networking-looks-like-when-you-ugcPost-7303531106694270976-0DrN/", go: "See the post" },
-  { kind: "site", label: "Client · AI training", letter: "T", look: "solid", art: "halves", title: "Claude for accessibility", sub: "Taught the Nudena Design team to use Claude for accessibility work", c: "B", ink: "#fff", url: "https://nudena.co/nudena-design", go: "See the studio" },
-  { kind: "site", label: "Accessibility audit", letter: "A", look: "dark", art: "arrow", title: "League Proof", sub: "Accessibility audit of the League Proof site", c: "R", ink: "#fff", url: "https://leagueproof.com/" },
+  { kind: "site", label: "Civic tech", letter: "C", look: "stub", art: "dots", title: "Florida Resource Map", sub: "UMSI spring break UX sprint for a nonprofit\u2019s resource map", c: "G", ink: "#111", url: "https://www.linkedin.com/posts/this-is-what-networking-looks-like-when-you-ugcPost-7303531106694270976-0DrN/", go: "See the post" },
+  { kind: "site", label: "Client · AI training", letter: "T", look: "solid", art: "halves", title: "Claude for accessibility", sub: "Taught the Nudena Design team to use Claude for accessibility work", c: "B", ink: "#111", url: "https://nudena.co/nudena-design", go: "See the studio" },
+  { kind: "site", label: "Accessibility audit", letter: "A", look: "dark", art: "arrow", title: "League Proof", sub: "Accessibility audit of the League Proof site", c: "R", ink: "#111", url: "https://leagueproof.com/" },
   { kind: "site", label: "Toolkit · small business", letter: "K", look: "strip", art: "checker", title: "PM starter kit", sub: "SMART goals, a project management guide and a team growth path for small teams", c: "O", ink: "#111", url: "" },
   { kind: "deck", label: "Claude skill", letter: "S", look: "stub", art: "quarters", title: "Consulting deck skill", sub: "My Claude skill for strategy-firm slides: action titles, one exhibit each. Flip through a deck that explains how it works, then download the skill.", c: "P", ink: "#fff", go: "View the deck", download: "/skill/consulting-slide-layouts-SKILL.md", slides: [
     ["/deck3/k-01.jpg", "Consulting decks, on rails"],
@@ -109,7 +109,7 @@ function abBuild() {
       <span class="strip" aria-hidden="true"><span>&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</span><span>${n2("M")} ${R.M.cap.toUpperCase()}</span></span>
     </button>
     <button type="button" class="sp-arrow" data-id="V" aria-label="${R.V.word}: ${R.V.sub}">
-      <span class="disc" aria-hidden="true">${arrowSvg(90, "#fff")}</span>
+      <span class="disc" aria-hidden="true">${arrowSvg(90, "#111")}</span>
       <span class="sp-foot" aria-hidden="true"><b>${R.V.word}</b><span>${R.V.sub}</span><i>${R.V.id}</i></span>
     </button>
     <button type="button" class="sp-exit sp-civic" data-id="C" aria-label="${R.C.word}: ${R.C.sub}">
