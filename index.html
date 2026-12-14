@@ -12,20 +12,20 @@
 <meta property="og:url" content="https://jesscummingsportfolio.com/">
 <meta property="og:image" content="https://jesscummingsportfolio.com/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#121110">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <style>
-:root{box-sizing:border-box}body{margin:0;background:#111;color:#f4f4f2}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
+:root{box-sizing:border-box}body{margin:0;background:#121110;color:#F3EEE4}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
 /* live site: review controls stay hidden unless the URL has ?review */
 html:not(.review) .bar{display:none!important}
 .skip-intro{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9;
-  font:700 15px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#f4f4f2;background:#111;border:0;border-radius:999px;
-  box-shadow:inset 0 0 0 2px #f4f4f2;padding:14px 20px;min-height:44px;cursor:pointer}
-.skip-intro:hover{background:#f4f4f2;color:#111}
-.skip-intro:focus-visible{outline:3px solid #FCCC0A;outline-offset:3px}
+  font:700 15px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#F3EEE4;background:#121110;border:0;border-radius:999px;
+  box-shadow:inset 0 0 0 2px #F3EEE4;padding:14px 20px;min-height:44px;cursor:pointer}
+.skip-intro:hover{background:#F3EEE4;color:#111}
+.skip-intro:focus-visible{outline:3px solid #F5B82E;outline-offset:3px}
 html.review .skip-intro{display:none}
 </style>
 <script>if(/[?&]review\b/.test(location.search))document.documentElement.classList.add("review");</script>
@@ -41,8 +41,8 @@ html.review .skip-intro{display:none}
   <svg id="map" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
     <defs>
       <!-- signage icons, drawn like the subway map: accessible station, caution, walking transfer -->
-      <symbol id="i-acc" viewBox="0 0 30 30"><rect width="30" height="30" rx="3" fill="#0039A6"/><circle cx="16" cy="6.5" r="2.6" fill="#fff"/><path d="M15 10v7h6l3 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.5 13.5a6 6 0 1 0 8 7.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></symbol>
-      <symbol id="i-warn" viewBox="0 0 30 30"><path d="M15 2.5 28.5 27h-27z" fill="#FCCC0A" stroke="#111" stroke-width="1.5" stroke-linejoin="round"/><rect x="13.6" y="10" width="2.8" height="9" rx="1.2" fill="#111"/><circle cx="15" cy="22.6" r="1.7" fill="#111"/></symbol>
+      <symbol id="i-acc" viewBox="0 0 30 30"><rect width="30" height="30" rx="3" fill="#3B8FE0"/><circle cx="16" cy="6.5" r="2.6" fill="#fff"/><path d="M15 10v7h6l3 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.5 13.5a6 6 0 1 0 8 7.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></symbol>
+      <symbol id="i-warn" viewBox="0 0 30 30"><path d="M15 2.5 28.5 27h-27z" fill="#F5B82E" stroke="#111" stroke-width="1.5" stroke-linejoin="round"/><rect x="13.6" y="10" width="2.8" height="9" rx="1.2" fill="#111"/><circle cx="15" cy="22.6" r="1.7" fill="#111"/></symbol>
       <symbol id="i-walk" viewBox="0 0 30 30"><circle cx="16" cy="5" r="2.8" fill="var(--fg)"/><path d="M15 9l-3 7 3 4-2 7M15 9l4 5 3 1M12 16l-4 3H6M15 20l4 7" fill="none" stroke="var(--fg)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     </defs>
     <g id="trails" stroke-width="20"></g>
@@ -65,7 +65,7 @@ html.review .skip-intro{display:none}
   <a class="brand" href="#top"><span class="brand-line" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Jess Cummings</a>
   <ul id="navList">
     <li><a class="route" href="#tripslip" data-jump><span class="bullet dark-text" style="--c:var(--Y)">01</span><span class="lbl">Work</span></a></li>
-    <li><a class="route" href="/play" data-view="play"><span class="bullet" style="--c:var(--P)">02</span><span class="lbl">Play</span></a></li>
+    <li><a class="route" href="/play" data-view="play"><span class="bullet" style="--c:var(--P); --on:#fff">02</span><span class="lbl">Play</span></a></li>
     <li><a class="route" href="/about" data-view="about"><span class="bullet" style="--c:var(--R)">03</span><span class="lbl">About</span></a></li>
     <li><a class="route" href="#contact" data-end><span class="bullet" style="--c:var(--G)">04</span><span class="lbl">Contact</span></a></li>
   </ul>
@@ -162,7 +162,7 @@ html.review .skip-intro{display:none}
     </a>
   </article>
 
-  <article class="stop" id="ai-startup" style="--c:var(--P)">
+  <article class="stop" id="ai-startup" style="--c:var(--P); --on:#fff">
     <div class="stop-head"><span class="bullet">A</span><span class="pill">AI Startup</span></div>
     <div class="stop-body">
       <p class="meta">Contract product designer · Fall 2026</p>
@@ -210,7 +210,7 @@ html.review .skip-intro{display:none}
         <p class="sf-k" id="sfLines">Lines</p>
         <ul>
           <li><a href="#tripslip" data-jump><i style="--c:var(--Y);color:#111">01</i>Work</a></li>
-          <li><a href="/play" data-view="play"><i style="--c:var(--P)">02</i>Play</a></li>
+          <li><a href="/play" data-view="play"><i style="--c:var(--P); --on:#fff">02</i>Play</a></li>
           <li><a href="/about" data-view="about"><i style="--c:var(--R)">03</i>About</a></li>
           <li><a href="#contact" data-end><i style="--c:var(--G)">04</i>Contact</a></li>
           <li><a href="/JessCummings_Resume.pdf" target="_blank" rel="noopener"><i style="--c:var(--GR)"><span class="jc-arrow" style="--rot:-45deg" aria-hidden="true"></span></i>Resume <span class="sr">(PDF, opens in a new tab)</span></a></li>
@@ -256,10 +256,10 @@ html.review .skip-intro{display:none}
       <button class="about-back" type="button" id="aboutBack"><span class="arrow-dot" aria-hidden="true"><span class="jc-arrow" style="--rot:180deg" aria-hidden="true"></span></span>Back to the line</button></div>
     <h2 id="aboutTitle" class="kiosk-h">Hi, I&rsquo;m<span class="two">Jess</span></h2>
     <nav class="kiosk-dots" aria-label="Signs on this page">
-      <a class="kdot" href="#sg-process" style="--c:var(--R); --ink:#fff" aria-label="Process">01</a>
+      <a class="kdot" href="#sg-process" style="--c:var(--R); --ink:#111" aria-label="Process">01</a>
       <a class="kdot" href="#sg-how" style="--c:var(--Y); --ink:#111" aria-label="How I design">02</a>
-      <a class="kdot" href="#sg-transfer" style="--c:var(--B); --ink:#fff" aria-label="Business and engineering">03</a>
-      <a class="kdot" href="#sg-here" style="--c:var(--G); --ink:#fff" aria-label="Where I'm from">04</a>
+      <a class="kdot" href="#sg-transfer" style="--c:var(--B); --ink:#111" aria-label="Business and engineering">03</a>
+      <a class="kdot" href="#sg-here" style="--c:var(--G); --ink:#111" aria-label="Where I'm from">04</a>
       <a class="kdot" href="#sg-off" style="--c:var(--P); --ink:#fff" aria-label="Off the clock">05</a>
     </nav>
     <div class="kiosk-cue">
@@ -314,7 +314,7 @@ html.review .skip-intro{display:none}
         <h3 id="h-how">How I design<span class="two">Function before finish</span></h3>
         <figure class="stack" aria-label="How I design, built from the bottom up">
           <div class="stack-layers" id="stackLayers" role="group" aria-label="Design layers, top to bottom">
-            <button type="button" class="layer" data-k="Last" data-d="Brand and polish go on top of a structure that already works." aria-pressed="false" style="--c:var(--B); --ink:#fff"><b>3</b>Visual polish</button>
+            <button type="button" class="layer" data-k="Last" data-d="Brand and polish go on top of a structure that already works." aria-pressed="false" style="--c:var(--B); --ink:#111"><b>3</b>Visual polish</button>
             <button type="button" class="layer" data-k="Then" data-d="Native iOS and Android patterns, so people already know how things work." aria-pressed="false" style="--c:var(--O); --ink:#111"><b>2</b>Native patterns</button>
             <button type="button" class="layer" data-k="First" data-d="Information architecture. The structure decides what the screens need to be." aria-pressed="true" style="--c:var(--Y); --ink:#111"><b>1</b>Structure</button>
           </div>
@@ -355,7 +355,7 @@ html.review .skip-intro{display:none}
         <h3 id="h-board">Now serving</h3>
         <ul>
           <li><i style="--c:var(--Y); --ink:#111">T</i><span>TripSlip<small>Product designer</small></span><em>Ongoing</em></li>
-          <li><i style="--c:var(--G); --ink:#fff">C</i><span>Constrat AI<small>Research + product design</small></span><em>Ongoing</em></li>
+          <li><i style="--c:var(--G); --ink:#111">C</i><span>Constrat AI<small>Research + product design</small></span><em>Ongoing</em></li>
         </ul>
       </article>
 
@@ -395,7 +395,7 @@ html.review .skip-intro{display:none}
       <article class="sn sn-tools" aria-labelledby="h-tools">
         <div class="sn-head"><span>Toolbox</span><span>07</span></div>
         <h3 id="h-tools">What I build with</h3>
-        <div class="tool-groups"><div class="tg"><span class="tg-k"><i style="background:var(--Y)" aria-hidden="true"></i>Design + build</span><ul class="pills" aria-label="Design + build"><li style="--c:var(--Y); --ink:#111">Figma</li><li style="--c:var(--Y); --ink:#111">FigJam</li><li style="--c:var(--Y); --ink:#111">Webflow</li><li style="--c:var(--Y); --ink:#111">Framer</li><li style="--c:var(--Y); --ink:#111">HTML/CSS</li><li style="--c:var(--Y); --ink:#111">Storybook</li><li style="--c:var(--Y); --ink:#111">GitHub</li><li style="--c:var(--Y); --ink:#111">Claude AI</li></ul></div><div class="tg"><span class="tg-k"><i style="background:var(--R)" aria-hidden="true"></i>Research</span><ul class="pills" aria-label="Research"><li style="--c:var(--R); --ink:#fff">UserTesting</li><li style="--c:var(--R); --ink:#fff">Lookback</li><li style="--c:var(--R); --ink:#fff">Dovetail</li></ul></div><div class="tg"><span class="tg-k"><i style="background:var(--B)" aria-hidden="true"></i>Data + accessibility</span><ul class="pills" aria-label="Data + accessibility"><li style="--c:var(--B); --ink:#fff">Microsoft Clarity</li><li style="--c:var(--B); --ink:#fff">PostHog</li><li style="--c:var(--B); --ink:#fff">Google Analytics</li><li style="--c:var(--B); --ink:#fff">Power BI</li><li style="--c:var(--B); --ink:#fff">axe</li><li style="--c:var(--B); --ink:#fff">WAVE</li></ul></div><div class="tg"><span class="tg-k"><i style="background:var(--G)" aria-hidden="true"></i>Team</span><ul class="pills" aria-label="Team"><li style="--c:var(--G); --ink:#fff">Notion</li><li style="--c:var(--G); --ink:#fff">Jira</li><li style="--c:var(--G); --ink:#fff">Linear</li><li style="--c:var(--G); --ink:#fff">Trello</li></ul></div></div>
+        <div class="tool-groups"><div class="tg"><span class="tg-k"><i style="background:var(--Y)" aria-hidden="true"></i>Design + build</span><ul class="pills" aria-label="Design + build"><li style="--c:var(--Y); --ink:#111">Figma</li><li style="--c:var(--Y); --ink:#111">FigJam</li><li style="--c:var(--Y); --ink:#111">Webflow</li><li style="--c:var(--Y); --ink:#111">Framer</li><li style="--c:var(--Y); --ink:#111">HTML/CSS</li><li style="--c:var(--Y); --ink:#111">Storybook</li><li style="--c:var(--Y); --ink:#111">GitHub</li><li style="--c:var(--Y); --ink:#111">Claude AI</li></ul></div><div class="tg"><span class="tg-k"><i style="background:var(--R)" aria-hidden="true"></i>Research</span><ul class="pills" aria-label="Research"><li style="--c:var(--R); --ink:#111">UserTesting</li><li style="--c:var(--R); --ink:#111">Lookback</li><li style="--c:var(--R); --ink:#111">Dovetail</li></ul></div><div class="tg"><span class="tg-k"><i style="background:var(--B)" aria-hidden="true"></i>Data + accessibility</span><ul class="pills" aria-label="Data + accessibility"><li style="--c:var(--B); --ink:#111">Microsoft Clarity</li><li style="--c:var(--B); --ink:#111">PostHog</li><li style="--c:var(--B); --ink:#111">Google Analytics</li><li style="--c:var(--B); --ink:#111">Power BI</li><li style="--c:var(--B); --ink:#111">axe</li><li style="--c:var(--B); --ink:#111">WAVE</li></ul></div><div class="tg"><span class="tg-k"><i style="background:var(--G)" aria-hidden="true"></i>Team</span><ul class="pills" aria-label="Team"><li style="--c:var(--G); --ink:#111">Notion</li><li style="--c:var(--G); --ink:#111">Jira</li><li style="--c:var(--G); --ink:#111">Linear</li><li style="--c:var(--G); --ink:#111">Trello</li></ul></div></div>
       </article>
       </div>
 

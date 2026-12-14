@@ -34,10 +34,10 @@ requestAnimationFrame(frame);
   const view = document.getElementById("rideView"), track = document.getElementById("rideTrack");
   if (!view || !track) return;
   const STOPS = [
-    { name: "Discover", c: "B", ink: "#fff", desc: "Watch people do the work. Log what I hear." },
-    { name: "Define",   c: "B", ink: "#fff", desc: "Agree on one problem, and what solved looks like." },
-    { name: "Develop",  c: "G", ink: "#fff", desc: "Reuse what exists. Test options with real users." },
-    { name: "Deliver",  c: "G", ink: "#fff", desc: "Hand off every state. Check accessibility before release." },
+    { name: "Discover", c: "B", ink: "#111", desc: "Watch people do the work. Log what I hear." },
+    { name: "Define",   c: "B", ink: "#111", desc: "Agree on one problem, and what solved looks like." },
+    { name: "Develop",  c: "G", ink: "#111", desc: "Reuse what exists. Test options with real users." },
+    { name: "Deliver",  c: "G", ink: "#111", desc: "Hand off every state. Check accessibility before release." },
     { name: "Measure",  c: "GR", ink: "#111", desc: "Compare to where we started, then go again." }
   ];
   // line color arriving at / leaving each stop

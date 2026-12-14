@@ -60,7 +60,7 @@ const CASES = {
   // ConStrat is password protected: its content lives encrypted in LOCKED below.
   // To edit it, change locked-src/cases.json and run node locked-src/lock.js (never paste the text back here).
   motmot: {
-    ready: true, c: "B", ink: "#fff", text: "#7fa6ff", letter: "M", name: "Motmot", next: "constrat",
+    ready: true, c: "B", ink: "#111", text: "#7fa6ff", letter: "M", name: "Motmot", next: "constrat",
     kicker: "UX & product designer · October 2025–May 2026",
     title: ["Cities couldn’t tell what Motmot did.", "The new site says it in one screen."],
     lede: "Motmot sends inspection robots through underground water mains and turns what they find into condition data for cities. Its existing Webflow site made people work to learn that. I redesigned it around one story, from the problem to the robot to the proof, then measured whether people read further.",
@@ -87,7 +87,7 @@ const CASES = {
     ],
   },
   bridgestone: {
-    ready: true, c: "R", ink: "#fff", letter: "B", name: "Bridgestone", next: "motmot",
+    ready: true, c: "R", ink: "#111", letter: "B", name: "Bridgestone", next: "motmot",
     kicker: "Senior capstone · Project manager · Best UX Prototype, UMSI 2025",
     title: ["Fleet managers had four tire tools.", "We gave them one place to start."],
     lede: "Bridgestone’s tire-health tools each covered part of the job, and fleet managers had to piece them together. Our team of five spent a school year turning that into FleetFix, a single dashboard prototype. I managed the project and the client relationship, and pushed accessibility from the first wireframe.",
@@ -151,5 +151,5 @@ const CASES = {
         note: "To respect the client’s confidentiality, the company, product and screens are left out. More detail is available in an interview." },
     ],
   },
-  constrat: { ready: true, locked: true, c: "G", ink: "#fff", letter: "C", name: "Constrat AI", next: "ai-startup" },
+  constrat: { ready: true, locked: true, c: "G", ink: "#111", letter: "C", name: "Constrat AI", next: "ai-startup" },
 };
