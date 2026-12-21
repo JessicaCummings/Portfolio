@@ -304,6 +304,9 @@ html[data-ad="car"] .poster-foot span:last-child { order: 2; margin-left: auto; 
 .footer h2 { margin: 0; font-size: clamp(34px, 5vw, 64px); line-height: .98; letter-spacing: -0.025em; text-wrap: balance; }
 .footer .desc { margin: 0; font-size: 17px; line-height: 1.5; color: var(--body); }
 .footer .row { display: flex; gap: 10px; flex-wrap: wrap; }
+.email-line { margin: 0; font-size: 17px; line-height: 1.5; color: var(--body); }
+.email-line a { color: var(--fg); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.email-line a:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
 /* "ride back to": one roundel per project, ringed in its line color. Drop an <img> inside a roundel to swap the letter for the logo. */
 .served { display: grid; gap: 10px; margin-top: 12px; }
 .served ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 12px; flex-wrap: wrap; }
@@ -349,6 +352,7 @@ html[data-ad="car"] .poster-foot span:last-child { order: 2; margin-left: auto; 
 }
 .sf-brand { color: #fff; text-decoration: none; font-weight: 800; font-size: 26px; letter-spacing: -0.02em; }
 .sf-id p { margin: 6px 0 0; color: #a9a9a4; font-size: 15px; }
+.sf-id .sf-mail { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 .sf-id .sf-line { color: #fff; font-weight: 700; font-size: 17px; margin-top: 14px; max-width: 28ch; }
 .sf-k { margin: 0 0 12px; display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #a9a9a4; }
 .up { width: 16px; height: 16px; flex: none; }

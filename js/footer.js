@@ -16,7 +16,7 @@
       then();
     }, "Y"); };
     f.addEventListener("click", e => {
-      const a = e.target.closest("a"); if (!a || a.target === "_blank" || newTabClick(e)) return;
+      const a = e.target.closest("a"); if (!a || a.target === "_blank" || a.protocol === "mailto:" || newTabClick(e)) return;   // mailto opens the mail app
       e.preventDefault();
       if (a.hasAttribute("data-top")) return view.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
       if (a.dataset.view) { if (openView === a.dataset.view) return view.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); return document.querySelector(`.route[data-view="${a.dataset.view}"]`).click(); }
