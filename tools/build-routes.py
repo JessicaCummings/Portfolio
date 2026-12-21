@@ -18,7 +18,7 @@ import re
 from datetime import date
 from pathlib import Path
 
-SITE = "https://jesscummingsportfolio.com"
+SITE = "https://jessc.design"
 ROOT = Path(__file__).resolve().parent.parent
 NAME = "Jess Cummings"
 PRIVATE = {"constrat"}          # password protected: kept out of search engines and the sitemap

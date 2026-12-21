@@ -1,4 +1,4 @@
-# jesscummingsportfolio.com
+# jessc.design
 
 Portfolio of Jess Cummings, product designer in Detroit, MI. A subway-map site: the intro draws the map, then each case study is a station on the line.
 
