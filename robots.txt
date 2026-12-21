@@ -15,4 +15,4 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://jesscummingsportfolio.com/sitemap.xml
+Sitemap: https://jessc.design/sitemap.xml
