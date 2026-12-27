@@ -87,7 +87,7 @@ document.querySelectorAll("[data-top]").forEach(a => a.addEventListener("click",
 document.querySelectorAll(".site-foot [data-view]").forEach(a => a.addEventListener("click", e => { if (newTabClick(e)) return; e.preventDefault(); document.querySelector(`.route[data-view="${a.dataset.view}"]`).click(); }));
 document.querySelectorAll("[data-jump]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); rideTo(a.getAttribute("href").slice(1)); }));
 document.querySelector(".brand").addEventListener("click", e => { e.preventDefault(); page.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); });
-document.querySelectorAll(".cta:not([data-file]), .poster").forEach(a => a.addEventListener("click", e => {
+document.querySelectorAll(".stop .cta, .stop .poster").forEach(a => a.addEventListener("click", e => {
   if (newTabClick(e) && a.closest(".stop")) return;
   e.preventDefault();
   const id = a.closest(".stop") && a.closest(".stop").id;
